@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |Sangamithra.R | **Reg. No.:** | 26001739|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 13.11.2026| **Batch / Section:** |26ODJ153 |
 
 ---
 
@@ -66,13 +66,13 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test – simulation
 
-*[ Paste the Virtual Lab OCC simulation screenshot here ]*
+<img width="1122" height="792" alt="image" src="https://github.com/user-attachments/assets/c2302721-705a-4b11-8692-4877fcd33c56" />
 
 **Figure 2:** Virtual Lab simulation – open circuit test
 
 ### B. Load test – simulation
 
-*[ Paste the Virtual Lab load test simulation screenshot here ]*
+<img width="672" height="642" alt="image" src="https://github.com/user-attachments/assets/19af8b46-9cc8-4c23-a935-ad04330de460" />
 
 **Figure 3:** Virtual Lab simulation – load test
 
@@ -82,27 +82,26 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 | S. No. | Field current If (A) | Generated EMF Eg (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 | 115|0.16 |
+| 2 |120 |0.18 |
+| 3 | 126| 0.20|
+| 4 |129 | 0.21|
+| 5 |133 |0.23 |
+| 6 |135 |0.24 |
+| 7 |138 |0.28 |
+| 8 |142 |0.30 |
 
 ### B. Load test
 
 | S. No. | Load current IL (A) | Load voltage VL (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |1.2 | 220|
+| 2 |2.8 | 212|
+| 3 |3.2 |208 |
+| 4 |3.6 |205 |
+| 5 | 5.5| 200|
+| 6 | 7|195 |
+
 
 ## FORMULA
 
